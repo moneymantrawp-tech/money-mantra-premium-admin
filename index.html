@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Money Mantra Passport | Admin</title>
+<style>
+:root{--bg:#061f19;--panel:#0c3025;--line:#315b4b;--gold:#e9c568;--text:#f7f7ef;--muted:#b8c9bf;--danger:#612d2d;--green:#174b37}*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at top,#104333,#041b15 65%);color:var(--text);font-family:Inter,Arial,sans-serif}.wrap{max-width:1180px;margin:30px auto;padding:0 18px}.head{text-align:center;margin:24px 0 30px}.head h1{margin:0;color:var(--gold);font-size:clamp(25px,4vw,38px)}.head p{color:var(--muted)}.card{background:rgba(10,45,34,.96);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:18px;box-shadow:0 12px 30px #0002}.hidden{display:none!important}.muted{color:var(--muted)}label{display:block;font-weight:700;margin:13px 0 7px}input,textarea,select{width:100%;border:1px solid #587968;background:#061f19;color:white;border-radius:10px;padding:12px;font-size:15px}textarea{min-height:82px;resize:vertical}button{border:0;border-radius:10px;background:var(--gold);color:#142219;font-weight:800;padding:12px 17px;cursor:pointer;margin-top:12px}button:disabled{opacity:.55;cursor:wait}.secondary{background:#194b3a;color:#fff;border:1px solid #527b68}.danger{background:#612d2d;color:#fff}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px}.stat{padding:15px;border:1px solid var(--line);border-radius:12px;background:#09271e}.stat b{display:block;font-size:25px;color:var(--gold);margin-top:6px}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.tabs button{margin:0}.qcard{border:1px solid var(--line);border-radius:13px;padding:15px;margin:14px 0;background:#08271e}.qhead{display:flex;align-items:center;justify-content:space-between;gap:12px}.options{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:620px}th,td{padding:10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{color:var(--gold)}.message{padding:12px 15px;border-radius:10px;margin:12px 0;background:var(--green)}.error{background:var(--danger)}.actions{display:flex;gap:8px;flex-wrap:wrap}@media(max-width:700px){.grid,.options{grid-template-columns:1fr}.card{padding:17px}}
+
+/* MONEY MANTRA PREMIUM WHITE + EMERALD ADMIN THEME */
+:root{--bg:#eef5f0;--panel:#ffffff;--line:#c8ddd0;--gold:#d6a936;--text:#123d2d;--muted:#557465;--danger:#9f3030;--green:#176344;--deep:#0d4a33}
+body{background:linear-gradient(135deg,#edf6ef 0%,#f8fbf8 48%,#e4f0e8 100%);color:#123d2d}
+.wrap{max-width:1240px}
+.head{padding:22px 18px 18px;background:linear-gradient(115deg,#0c4b34,#19734d);border-radius:0 0 22px 22px;box-shadow:0 12px 28px #0c4b3426}
+.head h1{color:#fff;letter-spacing:.6px;text-shadow:0 2px 8px #0002}.head p{color:#e4f5e9}
+.card{background:#fff;color:#174a35;border:1px solid #c8dfd0;border-radius:4px;box-shadow:0 8px 24px #174a3512;animation:riseIn .42s ease both}
+.card h2,.card h3,.qcard h3{color:#14583b}
+.muted,label{color:#38664f}
+input,textarea,select{background:#fff!important;color:#174a35!important;border:1.5px solid #a9cbb6!important;border-radius:4px!important;box-shadow:inset 0 1px 2px #0d4a3308}
+input::placeholder,textarea::placeholder{color:#80998b}
+input:focus,textarea:focus,select:focus{outline:none;border-color:#168451!important;box-shadow:0 0 0 3px #16845120}
+button{border-radius:4px;background:linear-gradient(135deg,#e7c45f,#d5a936);color:#173d2b;box-shadow:0 4px 12px #b58d2928;transition:transform .18s ease,box-shadow .18s ease,filter .18s ease}
+button:hover{transform:translateY(-2px);box-shadow:0 7px 16px #174a3526;filter:saturate(1.08)}
+button:active{transform:translateY(0) scale(.98)}
+.secondary{background:#176344;color:#fff;border:1px solid #176344}
+.danger{background:#a63838;color:#fff}
+.stat{background:linear-gradient(145deg,#176344,#0d4a33);border:1px solid #2b8059;border-radius:4px;color:#fff;box-shadow:0 6px 15px #0d4a331b}
+.stat b{color:#ffe08a}
+.tabs{gap:9px}.tabs button{border-radius:4px}
+.qcard{background:#f7fbf8;color:#174a35;border:1px solid #c8dfd0;border-radius:4px;box-shadow:0 4px 14px #174a350b}
+.qcard .muted{color:#557465}
+.options{gap:10px}
+.tablewrap{border:1px solid #b9d5c4;border-radius:4px;overflow:auto;background:#fff;box-shadow:0 5px 18px #174a3510}
+table{border-collapse:separate;border-spacing:0;min-width:620px;background:#fff}
+th{background:#176344;color:#fff!important;font-weight:800;letter-spacing:.2px;border-bottom:2px solid #0d4a33}
+td{background:#fff;color:#174a35;border-bottom:1px solid #d8e8de}
+tbody tr:nth-child(even) td{background:#f1f8f3}
+tbody tr:hover td{background:#e3f2e8;transition:background .2s ease}
+th,td{padding:13px 12px}
+.message{background:#e5f5e9;color:#14583b;border:1px solid #b7ddc3;border-radius:4px;animation:popIn .35s ease both}
+.message.error{background:#fff0ef;color:#9b2929;border-color:#edc2bd}
+#login{background:#fff;color:#174a35}
+#dashboard>.card:first-child{background:#fff}
+#bankPanel,#aiPanel{background:#f7fbf8}
+.hidden{display:none!important}
+@keyframes riseIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes popIn{0%{opacity:0;transform:scale(.97)}70%{transform:scale(1.015)}100%{opacity:1;transform:scale(1)}}
+@keyframes publishPulse{0%{box-shadow:0 0 0 0 #1c9b5a55;transform:scale(1)}60%{box-shadow:0 0 0 12px #1c9b5a00;transform:scale(1.012)}100%{box-shadow:0 0 0 0 #1c9b5a00;transform:scale(1)}}
+.publish-success{animation:publishPulse .8s ease 2;border-color:#1b9658!important}
+@media(max-width:700px){.wrap{padding:0 12px}.head{border-radius:0 0 14px 14px}.card{padding:16px}.tablewrap{border-radius:4px}}
+
+
+/* MONEY MANTRA FINANCE-GRADE DASHBOARD REDESIGN — emerald, ivory & warm gold */
+:root{--mm-forest:#073b2b;--mm-emerald:#08734d;--mm-emerald2:#0d8a5b;--mm-gold:#e4b84f;--mm-ink:#142b22;--mm-muted:#6b8075;--mm-paper:#f4f7f2;--mm-line:#e1e9e2;--mm-white:#fff}
+html{scroll-behavior:smooth}body{font-family:Inter,"Segoe UI",Arial,sans-serif;background:var(--mm-paper);color:var(--mm-ink);background-image:radial-gradient(circle at 95% 0%,#e3f0e7 0,transparent 28%)}
+.wrap{max-width:1600px;margin:0 auto;padding:0 22px 40px}.head{position:relative;text-align:left;margin:0 -22px 24px;padding:23px clamp(22px,4vw,56px);border-radius:0;background:linear-gradient(110deg,#052e22 0%,#075238 58%,#0b6948 100%);box-shadow:0 10px 28px #052e2225;overflow:hidden}.head:after{content:"";position:absolute;right:5%;top:-90px;width:360px;height:240px;border:1px solid #ffffff16;border-radius:50%;box-shadow:0 0 0 24px #ffffff08,0 0 0 48px #ffffff06;pointer-events:none}.head h1{font-size:clamp(23px,3vw,34px);font-weight:850;letter-spacing:.7px;color:#fff;margin:0}.head p{font-size:14px;color:#d7e9de;margin:7px 0 0;letter-spacing:.3px}
+#notice{position:sticky;top:10px;z-index:20}.card{background:var(--mm-white);color:var(--mm-ink);border:1px solid var(--mm-line);border-radius:16px;padding:23px;margin-bottom:18px;box-shadow:0 5px 18px #163d2910;animation:mmFade .35s ease both}.card h2,.card h3,.qcard h3{color:var(--mm-forest);font-weight:800;letter-spacing:-.25px}.muted{color:var(--mm-muted)!important}label{color:#345c49;font-size:13px;font-weight:750;letter-spacing:.1px;margin:13px 0 7px}
+input,textarea,select{background:#fff!important;color:#173e2d!important;border:1px solid #cbdacf!important;border-radius:9px!important;padding:12px 13px!important;font:inherit;box-shadow:0 1px 2px #163d2908!important}input::placeholder,textarea::placeholder{color:#91a39a}input:focus,textarea:focus,select:focus{outline:0;border-color:#0b8054!important;box-shadow:0 0 0 3px #0b80541a!important}
+button{border:1px solid transparent;border-radius:9px;background:linear-gradient(135deg,#edca70,#d9ad43);color:#183827;font-weight:800;padding:11px 16px;box-shadow:0 4px 10px #a77b2220;transition:transform .18s ease,box-shadow .18s ease,filter .18s ease}button:hover{transform:translateY(-2px);box-shadow:0 8px 18px #123c2920;filter:saturate(1.06)}button:active{transform:translateY(0) scale(.985)}button:disabled{opacity:.58;cursor:wait;transform:none}.secondary{background:#0c6445;color:#fff;border-color:#0c6445;box-shadow:0 4px 10px #0c64451c}.danger{background:#fff1ef;color:#a52f2a;border:1px solid #efc8c3;box-shadow:none}
+.grid{gap:16px}.stats{grid-template-columns:repeat(5,minmax(0,1fr));gap:13px;margin-top:22px}.stat{position:relative;overflow:hidden;padding:18px 17px;background:#fff;border:1px solid #e1eae3;border-radius:14px;color:#587164;box-shadow:0 4px 14px #153d2910;min-height:94px}.stat:before{content:"";position:absolute;right:-18px;bottom:-28px;width:88px;height:88px;border-radius:50%;background:#eaf4ed}.stat b{position:relative;display:block;color:#07573a;font-size:30px;font-weight:850;margin-top:6px}.stat:first-child{border-top:3px solid #0a8053}.stat:nth-child(2){border-top:3px solid #d5a83e}.stat:nth-child(3){border-top:3px solid #0a8053}.stat:nth-child(4){border-top:3px solid #d5a83e}.stat:nth-child(5){border-top:3px solid #0a8053}
+/* App navigation */
+#dashboard .dashboard-shell{display:grid;grid-template-columns:225px minmax(0,1fr);gap:20px;align-items:start}.mm-sidebar{position:sticky;top:18px;background:linear-gradient(180deg,#073b2b,#052f23);border-radius:16px;padding:15px 12px;box-shadow:0 8px 22px #073b2b20;min-height:calc(100vh - 160px)}.mm-brand{color:#fff;font-size:15px;font-weight:900;letter-spacing:.6px;padding:10px 11px 18px;border-bottom:1px solid #ffffff20;margin-bottom:14px}.mm-brand span{display:block;color:#d9b75f;font-size:10px;letter-spacing:1.7px;margin-top:4px}.mm-nav{display:grid;gap:6px}.mm-nav button{width:100%;margin:0;text-align:left;background:transparent;color:#e8f3ec;border:1px solid transparent;box-shadow:none;padding:12px 13px;border-radius:10px;font-size:13px}.mm-nav button:before{display:inline-block;width:23px;color:#e7c66f;font-size:15px}.mm-nav button[data-tab="builder"]:before{content:"✎"}.mm-nav button[data-tab="tasks"]:before{content:"▤"}.mm-nav button[data-tab="responses"]:before{content:"▣"}.mm-nav button[data-tab="members"]:before{content:"♙"}.mm-nav button[data-tab="attendance"]:before{content:"▦"}.mm-nav button.active,.mm-nav button:hover{background:linear-gradient(100deg,#e8c36a,#d9ad43);color:#173b2b;border-color:#f1d68c;transform:translateX(2px)}.mm-nav button.active:before,.mm-nav button:hover:before{color:#173b2b}.mm-sidebar-foot{color:#b9d0c3;font-size:10px;line-height:1.5;padding:18px 10px 8px;margin-top:18px;border-top:1px solid #ffffff20}
+.mm-workspace{min-width:0}.mm-workspace>.card:first-child{padding:24px 25px;background:linear-gradient(120deg,#fff,#fbfdfb)}.mm-workspace>.card:first-child h2{font-size:23px}.mm-workspace>.card:first-child .muted{font-size:13px}.mm-workspace>.tabs{display:none!important}
+#builderTab,#tasksTab,#responsesTab,#membersTab,#attendanceTab{border-radius:16px}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}.tabs button{margin:0}.qcard{background:#f8fbf8;color:#173e2d;border:1px solid #dce8df;border-radius:12px;padding:16px;margin:13px 0;box-shadow:0 3px 12px #173e2d08}.qcard .muted{color:#70877b!important}.qhead{display:flex;align-items:center;justify-content:space-between;gap:12px}.options{gap:10px}.tablewrap{border:1px solid #dce8df;border-radius:12px;overflow:auto;background:#fff;box-shadow:0 4px 14px #173e2d0b}table{border-collapse:separate;border-spacing:0;min-width:680px;background:#fff}th{background:#07563a;color:#fff!important;font-weight:800;letter-spacing:.2px;border-bottom:0}td{background:#fff;color:#234c39;border-bottom:1px solid #e5ede7}tbody tr:nth-child(even) td{background:#f5f9f5}tbody tr:hover td{background:#eaf4ec}th,td{padding:14px 13px;font-size:13px}tbody tr:last-child td{border-bottom:0}
+.message{background:#eaf6ed;color:#14583b;border:1px solid #c7e4ce;border-radius:10px;padding:13px 16px;animation:mmPop .3s ease both}.message.error{background:#fff0ef;color:#9b2929;border-color:#efcbc6}#login{max-width:480px;margin:44px auto!important;padding:30px!important;border-radius:18px}#login h2{font-size:24px}#login button{width:100%}#bankPanel,#aiPanel{background:#f8fbf8}.publish-success{animation:mmPublish .85s ease 2;border-color:#15945b!important}
+#builderTab>h2{font-size:22px}#builderTab>.tabs button{padding:10px 14px}.actions{display:flex;gap:9px;flex-wrap:wrap;align-items:center}.actions button{margin-top:8px}
+@keyframes mmFade{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}@keyframes mmPop{0%{opacity:0;transform:scale(.97)}70%{transform:scale(1.01)}100%{opacity:1;transform:scale(1)}}@keyframes mmPublish{0%{box-shadow:0 0 0 0 #15945b55;transform:scale(1)}65%{box-shadow:0 0 0 13px #15945b00;transform:scale(1.008)}100%{box-shadow:0 0 0 0 #15945b00;transform:scale(1)}}
+@media(max-width:1050px){.stats{grid-template-columns:repeat(3,minmax(0,1fr))}.mm-sidebar{min-height:auto}}
+@media(max-width:760px){.wrap{padding:0 12px 28px}.head{margin:0 -12px 16px;padding:19px 17px}.head h1{font-size:22px}.card{padding:17px;border-radius:13px}#dashboard .dashboard-shell{grid-template-columns:1fr;gap:12px}.mm-sidebar{position:relative;top:0;min-height:0;padding:10px}.mm-brand{padding:5px 8px 10px;margin-bottom:8px}.mm-nav{display:flex;overflow-x:auto;gap:6px;padding-bottom:3px}.mm-nav button{white-space:nowrap;width:auto;flex:0 0 auto;padding:10px 12px}.mm-sidebar-foot{display:none}.stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.stat{padding:13px;min-height:82px}.stat b{font-size:25px}.grid,.options{grid-template-columns:1fr}th,td{padding:11px 10px}.tablewrap{border-radius:10px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition:none!important}}
+
+</style></head><body><main class="wrap"><header class="head"><h1>MONEY MANTRA PASSPORT™</h1><p>Admin Dashboard · Task & Assessment Manager</p></header><div id="notice"></div>
+<section id="login" class="card" style="max-width:480px;margin:30px auto"><h2>Admin Login</h2><label>Admin Password</label><input id="password" type="password" autocomplete="current-password"><button id="loginBtn" onclick="adminLogin()">Login to Dashboard</button></section>
+<section id="dashboard" class="hidden"><div class="card"><div class="actions" style="justify-content:space-between;align-items:center"><div><h2 style="margin:0">Admin Dashboard</h2><p class="muted">Create your own tasks and questions. Review every member response.</p></div><button class="secondary" onclick="logout()">Logout</button></div><div class="stats" id="stats"></div></div>
+<div class="tabs"><button onclick="showTab('builder')">Create Task</button><button class="secondary" onclick="showTab('tasks')">Published Tasks</button><button class="secondary" onclick="showTab('responses')">Member Responses</button><button class="secondary" onclick="showTab('members')">Members</button><button class="secondary" onclick="showTab('attendance')">Attendance</button></div>
+<section id="builderTab" class="card"><h2>Create a New Task / Assessment</h2><p class="muted">Add 1 to 10 questions manually. No preset days, subjects or sample quiz topics are included.</p>
+<div class="tabs" style="margin:16px 0">
+<button class="secondary" onclick="builderMode('manual')">Manual Entry</button>
+<button class="secondary" onclick="builderMode('bank')">Ready-made Question Bank</button>
+<button class="secondary" onclick="builderMode('ai')">AI Question Generator</button>
+</div>
+<section id="bankPanel" class="qcard hidden">
+<h3>Ready-made Question Bank</h3><p class="muted">Category नुसार प्रश्न शोधा, निवडा आणि सध्याच्या Task मध्ये जोडा.</p>
+<div class="grid"><div><label>Category / Topic</label><input id="bankSearch" placeholder="उदा. SIP, Insurance, Stock Market" oninput="renderBank()"></div><div><label>Difficulty</label><select id="bankDifficulty" onchange="renderBank()"><option value="">All levels</option><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select></div></div>
+<div class="actions"><button class="secondary" onclick="loadQuestionBank()">Refresh Question Bank</button><button onclick="addSelectedBankQuestions()">Add Selected Questions to Task</button></div><div id="bankList" class="muted">Question Bank load करण्यासाठी Refresh क्लिक करा.</div>
+</section>
+<section id="aiPanel" class="qcard hidden">
+<h3><span style="color:var(--gold)">✦</span> AI Question Generator</h3><p class="muted">विषय द्या. AI प्रश्न, पर्याय, योग्य उत्तर आणि स्पष्टीकरण तयार करेल. Publish करण्यापूर्वी तपासा.</p>
+<div class="grid"><div><label>Topic / Subject</label><input id="aiTopic" placeholder="उदा. SIP आणि Mutual Fund Basics"></div><div><label>Number of questions</label><select id="aiCount"><option value="1" >1 questions</option><option value="2" >2 questions</option><option value="3" >3 questions</option><option value="4" >4 questions</option><option value="5" selected>5 questions</option><option value="6" >6 questions</option><option value="7" >7 questions</option><option value="8" >8 questions</option><option value="9" >9 questions</option><option value="10" >10 questions</option></select></div><div><label>Difficulty</label><select id="aiDifficulty"><option>Beginner</option><option selected>Intermediate</option><option>Advanced</option></select></div><div><label>Language</label><select id="aiLanguage"><option selected>Marathi</option><option>Marathi-English mix</option><option>English</option><option>Hindi</option></select></div></div>
+<div class="actions"><button id="generateBtn" onclick="generateAIQuestions()">Generate Questions with AI</button><button class="secondary" onclick="saveGeneratedToBank()">Save Generated Questions to Bank</button><button class="secondary" onclick="useGeneratedQuestions()">Add Generated Questions to Task</button></div><div id="aiPreview" class="muted"></div>
+</section>
+<div class="grid"><div><label>Task title</label><input id="taskTitle" placeholder="Enter your task or assessment title"></div><div><label>Reference / Day (optional)</label><input id="taskDay" placeholder="Optional label"></div></div><label>Instructions (optional)</label><textarea id="taskDescription" placeholder="Instructions for members"></textarea><div class="grid"><div><label>Due date (optional)</label><input id="taskDue" type="date"></div><div><label>Question count</label><select id="questionCount" onchange="setQuestionCount()"><option value="1">1 question</option><option value="2">2 questions</option><option value="3">3 questions</option><option value="4">4 questions</option><option value="5" selected>5 questions</option><option value="6">6 questions</option><option value="7">7 questions</option><option value="8">8 questions</option><option value="9">9 questions</option><option value="10">10 questions</option></select></div></div><div id="questionBuilder"></div><div class="actions"><button onclick="publishTask()" id="publishBtn">Publish Task</button><button class="secondary" onclick="resetBuilder()">Clear Form</button></div></section>
+<section id="tasksTab" class="card hidden"><h2>Published Tasks</h2><div id="tasksTable"></div></section><section id="responsesTab" class="card hidden"><h2>Member Responses</h2><p class="muted">Submitted answers and scores are also saved in the Task_Submissions worksheet.</p><div id="responsesTable"></div></section><section id="membersTab" class="card hidden"><h2>Members</h2><div id="membersTable"></div></section><section id="attendanceTab" class="card hidden"><h2>Attendance</h2><div id="attendanceTable"></div></section></section>
+</main><script>
+let adminToken='',dataCache=null;
+const $=id=>document.getElementById(id);const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function note(t,bad=false){$('notice').innerHTML='<div class="message '+(bad?'error':'')+'">'+esc(t)+'</div>';window.scrollTo({top:0,behavior:'smooth'});}function clearNote(){$('notice').innerHTML='';}
+async function callApi(action,payload={}){const r=await fetch('/.netlify/functions/passport',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action,payload})});let j;try{j=await r.json()}catch(e){throw new Error('Invalid API response. Check Netlify Function and Apps Script deployment.')}if(!r.ok||!j||j.ok===false)throw new Error(j?.error||('API error '+r.status));return j.result;}
+async function adminLogin(){const b=$('loginBtn');try{clearNote();b.disabled=true;const r=await callApi('adminLogin',{password:$('password').value});adminToken=r.token;if(!adminToken)throw new Error('Admin token missing from response.');$('login').classList.add('hidden');$('dashboard').classList.remove('hidden');await refreshData();showTab('builder');note('Welcome to Money Mantra Passport Admin Dashboard.');}catch(e){note(e.message,true)}finally{b.disabled=false}}
+async function refreshData(){dataCache=await callApi('adminData',{token:adminToken});renderStats();renderTables();}
+function renderTables(){renderTasks();renderResponses();renderMembers();renderAttendance();}
+
+let questionBankCache=[],generatedQuestions=[];
+function builderMode(mode){
+  $('bankPanel').classList.toggle('hidden',mode!=='bank');
+  $('aiPanel').classList.toggle('hidden',mode!=='ai');
+  $('questionBuilder').classList.toggle('hidden',mode!=='manual');
+  if(mode==='bank')loadQuestionBank();
+}
+async function loadQuestionBank(){
+  try{$('bankList').textContent='Loading question bank...';questionBankCache=await callApi('listQuestionBank',{token:adminToken});renderBank();}
+  catch(e){$('bankList').innerHTML='<div class="message error">'+esc(e.message)+'</div>';}
+}
+function renderBank(){
+  const term=($('bankSearch')?.value||'').toLowerCase(),level=$('bankDifficulty')?.value||'';
+  const rows=questionBankCache.filter(x=>(!term||x.category.toLowerCase().includes(term)||x.question.question.toLowerCase().includes(term))&&(!level||x.difficulty===level));
+  if(!rows.length){$('bankList').innerHTML='<p class="muted">या filter साठी प्रश्न उपलब्ध नाहीत. AI Generator मधून तयार करून Bank मध्ये Save करू शकता.</p>';return;}
+  $('bankList').innerHTML=rows.map(x=>`<label class="qcard" style="display:block;font-weight:400"><input type="checkbox" class="bankPick" data-index="${questionBankCache.indexOf(x)}" style="width:auto;margin-right:8px"><b>${esc(x.category)}</b> · ${esc(x.difficulty)}<br>${esc(x.question.question)}<br><small class="muted">${esc((x.question.options||[]).join(' | '))}</small></label>`).join('');
+}
+function addSelectedBankQuestions(){
+  try {
+    const selected = Array.from(document.querySelectorAll('.bankPick:checked'))
+      .map(el => questionBankCache[Number(el.dataset.index)])
+      .filter(x => x && x.question)
+      .map(x => ({
+        id: String(x.question.id || ''),
+        type: x.question.type || 'mcq',
+        question: String(x.question.question || ''),
+        options: Array.isArray(x.question.options) ? x.question.options : [],
+        correctAnswer: String(x.question.correctAnswer || ''),
+        explanation: String(x.question.explanation || '')
+      }));
+    if (!selected.length) { note('किमान एक प्रश्न निवडा.', true); return; }
+    if (selected.length > 10) { note('एका Task मध्ये जास्तीत जास्त 10 प्रश्न जोडता येतील.', true); return; }
+
+    const countField = $('questionCount');
+    const builder = $('questionBuilder');
+    if (!countField || !builder) throw new Error('Task question form सापडला नाही. कृपया पेज Refresh करा.');
+
+    countField.value = String(selected.length);
+    renderQuestionInputs(selected.length, selected);
+    builderMode('manual');
+    note(selected.length + ' प्रश्न Task मध्ये जोडले. आता Task Title आणि इतर माहिती भरा.');
+  } catch (e) {
+    note(e.message || 'प्रश्न जोडताना त्रुटी आली.', true);
+  }
+}
+async function generateAIQuestions(){
+  const btn=$('generateBtn');try{
+    btn.disabled=true;btn.textContent='Generating...';
+    const r=await callApi('generateAIQuestions',{token:adminToken,topic:$('aiTopic').value.trim(),count:Number($('aiCount').value),difficulty:$('aiDifficulty').value,language:$('aiLanguage').value});
+    generatedQuestions=r.questions||[];
+    $('aiPreview').innerHTML='<div class="message">'+esc(r.message)+'</div>'+generatedQuestions.map((q,i)=>`<div class="qcard"><b>Q${i+1}. ${esc(q.question)}</b><ol>${(q.options||[]).map(o=>'<li>'+esc(o)+'</li>').join('')}</ol><p><b>योग्य उत्तर:</b> '+esc(q.correctAnswer)+'</p><p class="muted">'+esc(q.explanation||'')+'</p></div>`).join('');
+  }catch(e){note(e.message,true);}finally{btn.disabled=false;btn.textContent='Generate Questions with AI';}
+}
+async function saveGeneratedToBank(){
+  try{if(!generatedQuestions.length)throw new Error('आधी AI कडून प्रश्न तयार करा.');
+    const r=await callApi('saveBankQuestions',{token:adminToken,category:$('aiTopic').value.trim(),difficulty:$('aiDifficulty').value,questions:generatedQuestions});note(r.message);await loadQuestionBank();
+  }catch(e){note(e.message,true);}
+}
+function useGeneratedQuestions(){
+  if(!generatedQuestions.length){note('आधी AI कडून प्रश्न तयार करा.',true);return;}
+  $('questionCount').value=String(generatedQuestions.length);renderQuestionInputs(generatedQuestions.length,generatedQuestions);builderMode('manual');note('AI प्रश्न Task मध्ये जोडले. तपासून Publish करा.');
+}
+function renderStats(){const s=dataCache?.stats||{};$('stats').innerHTML=[['Members',s.members||0],['Active Members',s.active||0],['Today Attendance',s.todayAttendance||0],['Tasks Published',s.tasks||0],['Responses',s.taskSubmissions||0]].map(x=>'<div class="stat">'+x[0]+'<b>'+x[1]+'</b></div>').join('')}
+function showTab(tab){['builder','tasks','responses','members','attendance'].forEach(x=>$(x+'Tab').classList.toggle('hidden',x!==tab));if(tab==='tasks')renderTasks();if(tab==='responses')renderResponses();if(tab==='members')renderMembers();if(tab==='attendance')renderAttendance();}
+function setQuestionCount(){const n=Number($('questionCount').value);const old=collectQuestions(false);renderQuestionInputs(n,old)}
+function renderQuestionInputs(n,old=[]){
+  const builder = $('questionBuilder');
+  if (!builder) throw new Error('Question builder सापडला नाही.');
+  builder.innerHTML = Array.from({length:n},(_,i)=>{
+    const q=old[i]||{};
+    return `<div class="qcard"><div class="qhead"><h3>Question ${i+1}</h3><span class="muted">${i+1} / ${n}</span></div><label>Question</label><textarea class="qtext" placeholder="Type your question">${esc(q.question||'')}</textarea><label>Answer format</label><select class="qtype" onchange="toggleQuestionType(this)"><option value="mcq" ${q.type!=='text'?'selected':''}>Multiple choice (with correct answer)</option><option value="text" ${q.type==='text'?'selected':''}>Written answer (member types response)</option></select><div class="mcqFields ${q.type==='text'?'hidden':''}"><label>Answer options</label><div class="options">${[0,1,2,3].map(j=>`<input class="qoption" placeholder="Option ${j+1}" value="${esc((q.options||[])[j]||'')}">`).join('')}</div><label>Correct answer</label><select class="qcorrect"><option value="">Choose correct option</option>${(q.options||[]).filter(Boolean).map(o=>`<option value="${esc(o)}" ${q.correctAnswer===o?'selected':''}>${esc(o)}</option>`).join('')}</select><p class="muted">Fill options first, then choose the correct answer. You can use 2–4 options.</p></div><label>Explanation (optional)</label><textarea class="qexplanation" placeholder="योग्य उत्तराचे थोडक्यात स्पष्टीकरण">${esc(q.explanation||"")}</textarea></div>`;
+  }).join('');
+  builder.querySelectorAll('.qcard').forEach(card=>{
+    card.querySelectorAll('.qoption').forEach(input=>input.addEventListener('input',()=>{
+      const sel=card.querySelector('.qcorrect');
+      if (!sel) return;
+      const previous=sel.value;
+      sel.innerHTML='<option value="">Choose correct option</option>'+Array.from(card.querySelectorAll('.qoption')).map(x=>x.value.trim()).filter(Boolean).map(x=>`<option value="${esc(x)}">${esc(x)}</option>`).join('');
+      sel.value=previous;
+    }));
+  });
+}
+function toggleQuestionType(sel){sel.closest('.qcard').querySelector('.mcqFields').classList.toggle('hidden',sel.value==='text')}
+function collectQuestions(validate=true){
+  const builder = $('questionBuilder');
+  if (!builder) throw new Error('Question builder सापडला नाही.');
+  const cards = Array.from(builder.querySelectorAll(':scope > .qcard'));
+  return cards.map((card,i)=>{
+    const questionField = card.querySelector('.qtext');
+    const typeField = card.querySelector('.qtype');
+    if (!questionField || !typeField) throw new Error('Question '+(i+1)+' चे fields उपलब्ध नाहीत.');
+    const question = questionField.value.trim();
+    const type = typeField.value;
+    if (validate && !question) throw new Error('Enter Question '+(i+1)+'.');
+    if (type === 'text') return {id:String(i+1),type,question};
+    const options = Array.from(card.querySelectorAll('.qoption')).map(x=>x.value.trim()).filter(Boolean);
+    const correctField = card.querySelector('.qcorrect');
+    const correctAnswer = correctField ? correctField.value : '';
+    if (validate && (options.length < 2 || !correctAnswer)) throw new Error('Complete at least two options and select the correct answer for Question '+(i+1)+'.');
+    const explanationField = card.querySelector('.qexplanation');
+    return {id:String(i+1),type,question,options,correctAnswer,explanation:explanationField ? explanationField.value.trim() : ''};
+  });
+})();
+function setActiveNav(btn){document.querySelectorAll('.mm-nav button').forEach(x=>x.classList.toggle('active',x===btn));}
+renderQuestionInputs(5,[]);
+</script></body></html>
